@@ -2,10 +2,10 @@
   "model_name": "Random Forest",
   "operating_threshold": 0.47,
   "total_locations": 419,
-  "total_prediction_records": 42675,
+  "total_prediction_records": 43094,
   "warnings": 167,
   "no_warnings": 252,
   "mean_landslide_probability": 0.4304207470979816,
-  "prediction_timestamp_utc": "2026-12-21T22:33:57.988911+00:00",
+  "prediction_timestamp_utc": "2026-12-22T03:55:26.466010+00:00",
   "phase": 9
 }
