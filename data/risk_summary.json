@@ -5,7 +5,7 @@
   "total_prediction_records": 43094,
   "warnings": 167,
   "no_warnings": 252,
-  "mean_landslide_probability": 0.4304207470979816,
-  "prediction_timestamp_utc": "2026-12-22T03:55:26.466010+00:00",
+  "mean_landslide_probability": 0.43042074709798167,
+  "prediction_timestamp_utc": "2026-12-22T11:24:22.941720+00:00",
   "phase": 9
 }
